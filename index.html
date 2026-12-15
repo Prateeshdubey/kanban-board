@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>TaskFlow Kanban Board</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>TaskFlow Kanban Board</h1>
+
+    <form class="task-form">
+        <input type="text" placeholder="Task title">
+        <select>
+            <option>Low</option>
+            <option>Medium</option>
+            <option>High</option>
+        </select>
+        <button type="button">Add Task</button>
+    </form>
+</header>
+
+<div class="board">
+
+    <div class="column">
+        <h2>To Do (2)</h2>
+
+        <div class="card">
+            <span class="high">High</span>
+            <h3>Design Homepage</h3>
+            <p>Due: 20 Dec 2026</p>
+        </div>
+
+        <div class="card">
+            <span class="medium">Medium</span>
+            <h3>Create Login Page</h3>
+            <p>Due: 22 Dec 2026</p>
+        </div>
+    </div>
+
+    <div class="column">
+        <h2>In Progress (2)</h2>
+
+        <div class="card">
+            <span class="high">High</span>
+            <h3>Build Navbar</h3>
+            <p>Due: 18 Dec 2026</p>
+        </div>
+
+        <div class="card">
+            <span class="low">Low</span>
+            <h3>Footer Section</h3>
+            <p>Due: 25 Dec 2026</p>
+        </div>
+    </div>
+
+    <div class="column">
+        <h2>Done (2)</h2>
+
+        <div class="card">
+            <span class="low">Low</span>
+            <h3>Project Setup</h3>
+            <p>Completed</p>
+        </div>
+
+        <div class="card">
+            <span class="medium">Medium</span>
+            <h3>Requirements Gathering</h3>
+            <p>Completed</p>
+        </div>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
